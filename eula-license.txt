@@ -1,54 +1,23 @@
-===========================================================
-          END USER LICENSE AGREEMENT (EULA)
-             X-CELL CLEANER - VERSI 2026
-===========================================================
-Terakhir Diperbarui: 26 Februari 2026
-Lisensi: Perangkat Lunak Berlisensi Terbatas
+END-USER LICENSE AGREEMENT (EULA)
+Perangkat Lunak: X-Cell Cleaner v1.2.0
+Pemegang Hak Cipta: Hadid Excell (2026)
 
-PERJANJIAN INI ADALAH KONTRAK HUKUM ANTARA ANDA (PENGGUNA) 
-DAN HADID EXCELL (PENGEMBANG). DENGAN MENGINSTAL ATAU 
-MENGGUNAKAN X-CELL CLEANER, ANDA MENYETUJUI SEMUA KETENTUAN INI.
+PENTING: BACALAH PERJANJIAN INI DENGAN SAKSAMA SEBELUM MENGGUNAKAN PERANGKAT LUNAK INI.
+
+Dengan menginstal, menyalin, atau menggunakan X-Cell Cleaner ("Perangkat Lunak"), Anda secara hukum mengikatkan diri dengan ketentuan EULA ini.
 
 1. PEMBERIAN LISENSI
-Hadid Excell memberikan Anda lisensi non-eksklusif untuk 
-mengunduh, menginstal, dan menggunakan fitur-fitur X-Cell Cleaner 
-pada satu perangkat yang tervalidasi melalui Hardware ID (HWID).
+Pengembang memberikan Anda hak terbatas, non-eksklusif, dan tidak dapat dipindahtangankan untuk menginstal dan menggunakan Perangkat Lunak ini secara pribadi pada perangkat Windows yang Anda miliki sesuai dengan jenis versi yang digunakan (Mode Standar Gratis atau Edisi Premium).
 
-2. KEPEMILIKAN INTELEKTUAL
-Aplikasi ini, termasuk kode sumber (.py), aset visual tema antarmuka, 
-logo, dan algoritma pembersihan adalah milik sah Hadid Excell. Hak cipta 
-dilindungi oleh undang-undang perlindungan perangkat lunak internasional tahun 2026.
+2. HAK CIPTA DAN KEPEMILIKAN
+Seluruh hak cipta, desain antarmuka (WinUI 3 / CustomTkinter), algoritma pembersihan (seperti Pembersihan Cerdas dan Pindai Mendalam), dan kode sumber dari X-Cell Cleaner sepenuhnya dimiliki oleh Hadid Excell. Perangkat Lunak ini dilindungi oleh undang-undang kekayaan intelektual.
 
-3. BATASAN PENGGUNAAN
-Anda dilarang keras untuk:
-   - Melakukan dekompilasi (reversing) terhadap executable aplikasi.
-   - Mendistribusikan ulang aplikasi tanpa izin tertulis.
-   - Menghapus informasi hak cipta di dalam antarmuka aplikasi.
-   - Menggunakan aplikasi untuk tujuan ilegal atau berbahaya.
+3. LARANGAN PENGGUNAAN
+Anda TIDAK diizinkan untuk:
+a. Membongkar, mendekompilasi (reverse engineering), atau mencoba menemukan kode sumber asli dari Perangkat Lunak.
+b. Memodifikasi file inti, memanipulasi memori waktu, atau mencoba melakukan bypass pada sistem enkripsi HMAC-SHA256 yang tertanam dalam sistem keamanan untuk membajak lisensi Premium.
+c. Mendistribusikan ulang, menjual, membuat alat keygen ilegal, atau menyewakan Perangkat Lunak ini tanpa izin tertulis dari Pengembang.
+d. Menggunakan Perangkat Lunak untuk tujuan merusak komponen sistem Windows orang lain.
 
-4. VALIDASI LISENSI (PREMIUM)
-Fitur Premium memerlukan aktivasi kunci lisensi resmi. Setiap 
-kunci akan mengunci salinan aplikasi ke Hardware ID perangkat Anda.
-Segala bentuk modifikasi pada sistem otentikasi luring (offline) 
-aplikasi akan membatalkan lisensi secara otomatis.
-
-5. PENYANGKALAN KERUSAKAN (NO WARRANTY)
-PENGEMBANG TIDAK MENJAMIN BAHWA APLIKASI AKAN BEBAS DARI ERROR.
-PENGGUNAAN FITUR SEPERTI 'REGISTRY CLEANER', 'DEFRAGMENT', ATAU 'FILE SHREDDER' 
-DILAKUKAN ATAS RISIKO PENGGUNA SENDIRI. HADID EXCELL TIDAK 
-BERTANGGUNG JAWAB ATAS KEGAGALAN SISTEM OPERASI ATAU HARDWARE.
-
-6. TERMINASI
-Lisensi ini berlaku hingga diakhiri. Lisensi akan berakhir secara 
-otomatis jika Anda gagal mematuhi ketentuan dalam EULA ini.
-Setelah terminasi, Anda harus menghapus semua salinan perangkat 
-lunak ini beserta kunci aktivasinya.
-
-7. HUKUM YANG BERLAKU
-Perjanjian ini diatur oleh hukum yang berlaku di wilayah domisili 
-pengembang dan standar keamanan perangkat lunak tahun 2026.
-
-===========================================================
-Copyright © 2026 Hadid Excell. All Rights Reserved.
-X-Cell Cleaner: Elegance in Performance, Privacy in Mind.
-===========================================================
+4. PENGHENTIAN
+EULA ini berlaku efektif hingga dihentikan. Hak lisensi Anda akan otomatis hangus dan dibatalkan tanpa pemberitahuan jika Anda gagal mematuhi salah satu ketentuan dalam perjanjian ini. Saat penghentian, Anda harus menghapus seluruh salinan Perangkat Lunak beserta file konfigurasinya dari perangkat Anda.

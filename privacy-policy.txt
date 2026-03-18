@@ -1,55 +1,19 @@
-===========================================================
-            KEBIJAKAN PRIVASI DETAIL: X-CELL CLEANER
-                  EDISI TEKNOLOGI TAHUN 2026
-===========================================================
-Terakhir Diperbarui: 26 Februari 2026
+PRIVACY POLICY (KEBIJAKAN PRIVASI)
+Aplikasi: X-Cell Cleaner v1.2.0
 Pengembang: Hadid Excell
 
-X-Cell Cleaner ("Aplikasi") dirancang untuk memberikan transparansi penuh 
-mengenai cara kami menangani data sistem Anda. Sebagai aplikasi 
-pembersih sistem, prioritas utama kami adalah keamanan lokal.
+Privasi Anda adalah prioritas utama kami. Kami membangun X-Cell Cleaner dengan prinsip transparansi dan keamanan data pengguna.
 
-1. DATA TEKNIS YANG DIPROSES
-Aplikasi melakukan pemindaian pada direktori sistem berikut untuk 
-tujuan optimalisasi:
-   - Direktori Temporary: %TEMP%, C:\Windows\Temp
-   - System Cache: Prefetch, Log Windows (.log, .evtx, .etl), DNS Cache.
-   - Browser Data: Cache, Riwayat, dan Cookies dari peramban yang terpasang.
-   - Registry Windows: Memindai entry kosong atau usang pada sistem 
-     Windows Registry untuk perbaikan stabilitas.
+1. APLIKASI BERJALAN SECARA OFFLINE
+X-Cell Cleaner dirancang untuk bekerja secara mandiri (Offline) di perangkat PC/Laptop Anda tanpa membutuhkan koneksi internet aktif untuk memindai atau membersihkan file. Koneksi internet hanya digunakan sesekali untuk sinkronisasi waktu (NTP Server Time) guna memvalidasi masa berlaku lisensi. Kami TIDAK memanen, mengunggah, atau menyimpan file pribadi (dokumen, foto, video) Anda ke server eksternal mana pun.
 
-2. IDENTIFIKASI PERANGKAT (HARDWARE ID)
-Untuk mengaktifkan fitur Premium dan mencegah penyalahgunaan lisensi, 
-aplikasi menghasilkan "X-Cell Unique ID" melalui:
-   - Enkripsi SHA-256 pada UUID atau data kombinasi Node/Processor/Sistem.
-   - Data ini bersifat anonim dan tidak dapat digunakan untuk melacak 
-     identitas personal, lokasi, atau nama pengguna.
+2. PENGUMPULAN HARDWARE ID (HWID)
+Satu-satunya data identifikasi yang diproses oleh aplikasi adalah Hardware ID (HWID) perangkat Anda. HWID ini dienkripsi secara aman menggunakan standar SHA-256 dan di-hash (HMAC) murni secara lokal. Data ini hanya digunakan untuk mengunci dan memvalidasi Lisensi Premium di perangkat Anda.
 
-3. MANAJEMEN LOG & RIWAYAT (X-CELL CLEANER LOG)
-Setiap tindakan pembersihan dan error aplikasi dicatat secara lokal di dalam file:
-   - File log teknis di 'logs/xcell_cleaner.log'.
-   - File riwayat pembersihan UI di 'app_cache/history.json'.
-Log ini bersifat lokal 100% dan tidak dikirim ke server cloud mana pun.
+3. MODUL PERLINDUNGAN PRIVASI
+Fitur "Perlindungan Privasi" dan "Riwayat Browser" berfungsi untuk melindungi Anda dengan menghapus riwayat selancar web (Cookies, History), data cache peramban, dan jejak pelacak (Tracker) langsung dari direktori lokal Windows Anda. Data ini dihancurkan secara permanen di perangkat Anda dan tidak dikirimkan kepada kami.
 
-4. KEAMANAN PENGHAPUSAN (FILE SHREDDER)
-Saat menggunakan fitur Shredder, aplikasi menggunakan algoritma 
-penimpaan bit (Overwriting) acak secara berulang. Setelah proses selesai, 
-data tersebut secara teknis tidak dapat dipulihkan bahkan oleh software forensik.
+4. KEAMANAN PENYIMPANAN PENGATURAN
+Seluruh preferensi pengaturan aplikasi Anda (Tema, Auto-Startup, dll) disimpan dalam file konfigurasi lokal yang dienkripsi menggunakan standar militer AES-GCM (dengan base64 fallback) untuk mencegah manipulasi, peretasan lisensi, atau campur tangan pihak ketiga.
 
-5. AKSES SISTEM & IZIN ADMINISTRATOR
-Aplikasi memerlukan izin Administrator (UAC) untuk:
-   - Menghapus file sampah yang dilindungi sistem.
-   - Mengoptimalkan penggunaan RAM dan manajemen proses (psutil/EmptyStandbyList).
-   - Mengakses Windows Registry untuk perbaikan dan manajemen Startup.
-
-6. PIHAK KETIGA
-X-Cell Cleaner TIDAK mengandung iklan, tracker, atau skrip analitik 
-pihak ketiga. Kami tidak menjual data pemindaian sistem Anda.
-
-7. PERNYATAAN KEPATUHAN
-Aplikasi ini mematuhi standar privasi perlindungan data lokal tahun 2026, 
-memastikan bahwa kontrol penuh atas file tetap berada di tangan pengguna.
-
-===========================================================
-Copyright © 2026 X-Cell Cleaner - Professional System Care
-===========================================================
+Jika Anda memiliki kekhawatiran terkait privasi, silakan hubungi Pengembang melalui WhatsApp atau Email resmi yang tertera di website.

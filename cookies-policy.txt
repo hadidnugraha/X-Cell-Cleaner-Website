@@ -1,48 +1,18 @@
-===========================================================
-             KEBIJAKAN COOKIES X-CELL CLEANER
-                  EDISI TEKNOLOGI TAHUN 2026
-===========================================================
-Terakhir Diperbarui: 26 Februari 2026
+COOKIES POLICY (KEBIJAKAN COOKIES)
+Berlaku untuk Website Resmi X-Cell Cleaner
 
-Kebijakan ini menjelaskan bagaimana X-Cell Cleaner menggunakan 
-penyimpanan data konfigurasi lokal di PC Anda dan di situs resmi.
+1. APA ITU COOKIES?
+Cookies adalah file teks kecil yang disimpan di peramban web (browser) komputer atau perangkat seluler Anda ketika mengunjungi sebuah website. Cookies membantu website mengingat preferensi dan aktivitas Anda.
 
-1. APAKAH KAMI MENGGUNAKAN COOKIES?
-Pada aplikasi Desktop (X-Cell Cleaner):
-Kami TIDAK menggunakan cookies pelacak. Kami hanya menggunakan 
-"Local Configuration" berupa file terenkripsi (config.json) 
-dan riwayat aktivitas (app_cache/history.json) untuk menyimpan preferensi 
-Anda (seperti status aktivasi Premium, mode tema tampilan, dan skala UI).
-
-Pada Landing Page (Website):
-Kami hanya menggunakan cookies esensial yang diperlukan untuk 
-keamanan situs dan memastikan pengunduhan file eksekusi atau rilis 
-berjalan dengan lancar.
-
-2. PENYIMPANAN LOKAL (LOCAL STORAGE)
-Aplikasi menggunakan penyimpanan lokal di PC Anda untuk:
-   - Sesi Lisensi: Mengingat status aktivasi Premium Anda melalui config.json.
-   - Preferensi Visual: Memuat pengaturan skala UI dan tema aplikasi.
-   - Log Aktivitas: Menyimpan riwayat pembersihan teknis di folder /logs/ dan folder cache.
+2. BAGAIMANA WEBSITE X-CELL CLEANER MENGGUNAKAN COOKIES?
+Website resmi X-Cell Cleaner (tempat Anda mengunduh aplikasi dan melihat panduan) menggunakan Cookies secara sangat minimal untuk keperluan berikut:
+- Essential Cookies: Mengingat status navigasi antar tab (Beranda, Fitur, Panduan, Lisensi, Bantuan) agar halaman tidak perlu dimuat ulang dari awal.
+- Analytics Anonim: Membantu kami memahami berapa banyak pengunjung yang mengklik tombol "Download App" tanpa merekam identitas, IP asli, maupun lokasi akurat pengunjung.
 
 3. COOKIES PIHAK KETIGA
-Kami berkomitmen pada privasi penuh:
-   - TIDAK ADA Cookies Iklan (Advertising Cookies).
-   - TIDAK ADA Cookies Analitik yang memata-matai sistem Anda.
-   - TIDAK ADA Tracking Pixel dari media sosial.
+Kami menyediakan tautan pembayaran terintegrasi (GoPay, DANA, OVO, QRIS) dan kontak WhatsApp. Ketika Anda mengklik tautan tersebut, platform pihak ketiga tersebut mungkin akan menanamkan Cookies mereka sendiri ke browser Anda, yang sepenuhnya tunduk pada kebijakan privasi masing-masing platform tersebut.
 
-4. CARA MENGELOLA PENYIMPANAN
-Anda memiliki kendali penuh:
-   - Di Aplikasi: Anda dapat menghapus semua riwayat konfigurasi dan 
-     mencabut (reset) lisensi perangkat melalui menu Pengaturan & Tema.
-   - Di Browser: Anda dapat menghapus cache dan cookies melalui 
-     pengaturan browser Anda kapan saja.
+4. CARA MENGELOLA COOKIES
+Anda berhak untuk menonaktifkan Cookies melalui pengaturan browser Anda kapan saja. Namun, hal ini mungkin membuat beberapa interaksi pada website (seperti efek navigasi tab dan kelancaran user interface) menjadi kurang mulus. 
 
-5. PERUBAHAN KEBIJAKAN
-Karena teknologi berkembang, kami mungkin memperbarui kebijakan ini 
-di masa depan untuk mendukung fitur keamanan baru tahun 2026.
-
-===========================================================
-X-Cell Cleaner - Clean System, Clean Privacy.
-Copyright © 2026 Hadid Excell.
-===========================================================
+Selain itu, jika Anda ingin membersihkan seluruh cache, riwayat, dan cookies dari PC Anda, Anda bisa menggunakan modul "Riwayat Browser" yang tersedia langsung di dalam aplikasi desktop X-Cell Cleaner.
