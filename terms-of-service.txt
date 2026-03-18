@@ -1,24 +1,56 @@
-TERMS OF SERVICE (SYARAT DAN KETENTUAN)
-Aplikasi: X-Cell Cleaner
-Versi: v1.2.0
-Pengembang: Hadid Excell
-Pembaruan Terakhir: Maret 2026
+===========================================================
+             SYARAT DAN KETENTUAN (TERMS OF SERVICE)
+                X-CELL CLEANER - EDISI TAHUN 2026
+===========================================================
+Terakhir Diperbarui: 26 Februari 2026
 
-Dengan mengunduh, menginstal, dan menggunakan X-Cell Cleaner, Anda menyetujui syarat dan ketentuan berikut:
+Harap baca Syarat dan Ketentuan ini dengan saksama sebelum menggunakan 
+aplikasi X-Cell Cleaner. Dengan menggunakan aplikasi ini, Anda 
+dianggap telah menyetujui poin-poin di bawah ini:
 
-1. KETENTUAN PENGGUNAAN LISENSI
-- Versi Gratis (Standar) dapat digunakan tanpa batas waktu dengan akses ke modul dasar.
-- Versi Premium (Pro Version) memerlukan pembelian lisensi yang dikunci secara spesifik pada perangkat keras Anda (Hardware ID / HWID Binding) menggunakan enkripsi HMAC-SHA256.
-- Lisensi Premium hanya berlaku untuk 1 (satu) perangkat. Pemindahan lisensi ke PC baru memerlukan persetujuan dan verifikasi manual dari pihak Pengembang untuk melakukan reset HWID.
+1. LISENSI PENGGUNAAN
+X-Cell Cleaner memberikan lisensi terbatas, non-eksklusif, dan tidak 
+dapat dipindahtangankan untuk menggunakan perangkat lunak ini guna 
+keperluan pembersihan dan optimasi sistem pribadi Anda.
 
-2. FITUR LANJUTAN & RISIKO PENGGUNAAN
-Beberapa fitur lanjutan berinteraksi langsung dengan inti OS Windows Anda. Dengan menggunakan aplikasi ini, Anda memahami dan menyetujui bahwa:
-- OPTIMASI REGISTRY: Memodifikasi Registry berisiko menyebabkan instabilitas OS Windows. Meskipun aplikasi membuat cadangan (Reg Backup) otomatis dan mendukung System Restore Point, Pengembang tidak bertanggung jawab atas kerusakan sistem yang terjadi akibat kelalaian pengguna.
-- HAPUS PERMANEN & DEFRAG DRIVE: Penggunaan fitur ini pada drive bertipe Solid State Drive (SSD / NVMe) yang dilakukan secara terus-menerus dapat mengurangi umur (TBW) SSD Anda akibat intervensi pada algoritma 'Wear-Leveling'.
-- OPTIMASI RAM & MODE GAME: Aplikasi akan memaksa OS untuk menurunkan prioritas memori dan mematikan proses latar belakang tertentu secara paksa. Harap simpan pekerjaan atau dokumen Anda sebelum menjalankan fitur ini.
+2. PENGGUNAAN HARDWARE ID (HWID)
+Aplikasi menggunakan identifikasi hardware (HWID) yang dienkripsi 
+untuk memvalidasi lisensi. Satu lisensi hanya berlaku untuk satu 
+perangkat keras terdaftar. Upaya manipulasi HWID dapat menyebabkan 
+pembekuan lisensi secara otomatis.
 
 3. BATASAN TANGGUNG JAWAB (DISCLAIMER)
-Aplikasi X-Cell Cleaner disediakan secara "AS IS" (sebagaimana adanya). Pengembang (Hadid Excell) tidak bertanggung jawab atas hilangnya data pribadi, kerusakan perangkat keras, atau kerugian finansial yang diakibatkan oleh penggunaan perangkat lunak ini.
+   - X-Cell Cleaner disediakan "SEBAGAIMANA ADANYA" (As-Is).
+   - Pengembang (Hadid Excell) tidak bertanggung jawab atas kehilangan 
+     data, kerusakan sistem, atau gangguan operasional yang disebabkan 
+     oleh penggunaan fitur pembersihan, Defragmentasi, atau File Shredder.
+   - Pengguna bertanggung jawab penuh untuk mencadangkan (backup) data 
+     penting sebelum menjalankan fungsi 'Clean All', 'Registry Cleaner', 
+     atau 'File Shredder'.
 
-4. KEBIJAKAN PENGEMBALIAN DANA (REFUND)
-Karena sistem lisensi langsung terikat dengan HWID perangkat Anda seketika setelah diaktifkan dan tervalidasi oleh sistem, seluruh pembelian lisensi bersifat final dan tidak dapat dikembalikan (Non-refundable).
+4. FITUR FILE SHREDDER
+Anda memahami bahwa file yang dihapus melalui fitur "File Shredder" 
+menggunakan metode penimpaan permanen (overwriting) dan TIDAK DAPAT dipulihkan 
+kembali dengan cara apa pun, dan berpotensi memengaruhi umur SSD.
+Kami tidak bertanggung jawab atas penghapusan file yang tidak disengaja oleh pengguna.
+
+5. HAK AKSES ADMINISTRATOR
+Aplikasi memerlukan hak akses Administrator untuk memodifikasi file 
+sistem demi tujuan optimasi (termasuk merapikan Registry dan mematikan Startup).
+Pengguna memberikan izin kepada aplikasi untuk menjalankan perintah sistem 
+melalui skrip otomatis.
+
+6. LARANGAN REVERSE ENGINEERING
+Pengguna dilarang melakukan dekompilasi, reverse engineering, atau 
+mencoba mengambil kode sumber aplikasi untuk tujuan distribusi ulang 
+tanpa izin tertulis dari pengembang.
+
+7. PERUBAHAN LAYANAN
+Kami berhak memperbarui fitur, tampilan tema visual (seperti Dark Midnight, 
+Cyberpunk, dll.), dan algoritma pembersihan kapan saja demi meningkatkan performa aplikasi 
+di sistem operasi Windows terbaru tahun 2026.
+
+===========================================================
+X-Cell Cleaner - Professional System Maintenance.
+Developed by: Hadid Excell
+===========================================================
