@@ -1,0 +1,1942 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="X-Cell Cleaner Official - Pembersih Windows Lokal Buatan Indonesia. Bersihkan Perangkat Secara Totalitas.">
+    <meta name="theme-color" content="#121413">
+
+    <meta property="og:title" content="X-Cell Cleaner Official - Pembersih Lokal dan Terpercaya">
+    <meta property="og:description"
+        content="X-Cell Cleaner Official - Pembersih Windows Lokal Buatan Indonesia. Bersihkan Perangkat Secara Totalitas.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="preview.png">
+
+    <title>X-Cell Cleaner Official - Pembersih Lokal dan Terpercaya</title>
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚡</text></svg>">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Segoe+UI:wght@300;400;600;700&family=Montserrat:wght@600;700;800;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        /* [CSS TIDAK DIUBAH SAMA SEKALI UNTUK MEMPERTAHANKAN TEMA DARK MIDNIGHT] */
+        :root {
+            --bg-color: #121413;
+            --side-color: #1A1D1B;
+            --accent-color: #D49A6A;
+            --hover-color: #A67246;
+            --text-color: #E8E4D9;
+            --dim-color: #9C968B;
+            --card-color: #1E221F;
+            --border-color: #2C312E;
+            --success: #6E9C76;
+            --danger: #A44646;
+            --shadow-sm: 0 8px 24px rgba(0, 0, 0, 0.4);
+            --shadow-lg: 0 20px 40px rgba(0, 0, 0, 0.6);
+            --shadow-glow: 0 8px 25px rgba(212, 154, 106, 0.25);
+            --transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body.preload * {
+            transition: none !important;
+            animation: none !important;
+        }
+
+        body {
+            font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.7;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        nav {
+            background-color: rgba(26, 29, 27, 0.95);
+            backdrop-filter: blur(15px);
+            -webkit-backdrop-filter: blur(15px);
+            height: 85px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 8%;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 2000;
+            box-shadow: 0 4px 30px rgba(0, 0, 0, 0.5);
+            border-bottom: 1px solid var(--border-color);
+            transition: var(--transition);
+        }
+
+        .logo-area {
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .logo-text {
+            color: var(--text-color);
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1.9rem;
+            font-weight: 900;
+            letter-spacing: -0.5px;
+            display: flex;
+            align-items: center;
+        }
+
+        .logo-text span {
+            color: var(--accent-color);
+            font-size: 0.85rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 2.5px;
+            margin-left: 10px;
+            border-left: 2px solid rgba(212, 154, 106, 0.5);
+            padding-left: 10px;
+            line-height: 1;
+            transition: var(--transition);
+        }
+
+        .logo-area:hover .logo-text span {
+            color: var(--text-color);
+            text-shadow: 0 0 15px rgba(212, 154, 106, 0.5);
+        }
+
+        .nav-links {
+            display: flex;
+            height: 100%;
+            list-style: none;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .nav-links li {
+            height: 100%;
+        }
+
+        .tab-btn {
+            height: 100%;
+            padding: 0 22px;
+            display: flex;
+            align-items: center;
+            color: var(--dim-color);
+            text-decoration: none;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+            border: none;
+            background: transparent;
+            font-size: 0.95rem;
+            font-family: 'Segoe UI', sans-serif;
+            position: relative;
+        }
+
+        .tab-btn::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 0;
+            height: 4px;
+            background-color: var(--accent-color);
+            transition: width 0.3s ease;
+            border-radius: 4px 4px 0 0;
+        }
+
+        .tab-btn:hover {
+            color: var(--text-color);
+            background: rgba(255, 255, 255, 0.02);
+        }
+
+        .tab-btn:hover::after {
+            width: 70%;
+        }
+
+        .tab-btn.active {
+            color: var(--text-color);
+            background: rgba(255, 255, 255, 0.05);
+            font-weight: 700;
+        }
+
+        .tab-btn.active::after {
+            width: 100%;
+            background-color: var(--accent-color);
+            box-shadow: 0 -2px 10px rgba(212, 154, 106, 0.5);
+        }
+
+        .nav-actions {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .download-nav-btn {
+            background: linear-gradient(135deg, var(--accent-color), var(--hover-color));
+            color: var(--bg-color);
+            padding: 12px 26px;
+            border-radius: 12px;
+            text-decoration: none;
+            font-weight: 700;
+            transition: var(--transition);
+            border: none;
+            cursor: pointer;
+            font-size: 0.95rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            font-family: 'Segoe UI', sans-serif;
+            box-shadow: 0 4px 15px rgba(212, 154, 106, 0.2);
+        }
+
+        .download-nav-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: var(--shadow-glow);
+            background: linear-gradient(135deg, var(--hover-color), var(--accent-color));
+        }
+
+        .btn-outline {
+            background: transparent !important;
+            border: 2px solid var(--accent-color) !important;
+            color: var(--accent-color) !important;
+            box-shadow: none;
+        }
+
+        .btn-outline:hover {
+            background: var(--accent-color) !important;
+            color: var(--bg-color) !important;
+            box-shadow: var(--shadow-glow);
+        }
+
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            color: var(--text-color);
+            font-size: 1.8rem;
+            cursor: pointer;
+            z-index: 2001;
+            transition: var(--transition);
+        }
+
+        .mobile-menu-btn:hover {
+            color: var(--accent-color);
+            transform: scale(1.1);
+        }
+
+        .content-container {
+            margin-top: 85px;
+            min-height: calc(100vh - 85px);
+        }
+
+        .tab-content {
+            display: none;
+            padding: 80px 8%;
+            animation: slideUpFade 0.6s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+            opacity: 0;
+            transform: translateY(25px);
+        }
+
+        .tab-content.active {
+            display: block;
+        }
+
+        @keyframes slideUpFade {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .hero-section {
+            display: grid;
+            grid-template-columns: 1.1fr 0.9fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .hero-text h1 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 3.8rem;
+            line-height: 1.15;
+            margin-bottom: 25px;
+            color: var(--text-color);
+            font-weight: 900;
+        }
+
+        .hero-text p {
+            font-size: 1.15rem;
+            margin-bottom: 40px;
+            color: var(--dim-color);
+            max-width: 600px;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+            margin-bottom: 40px;
+        }
+
+        .hero-buttons .download-nav-btn {
+            padding: 16px 36px;
+            font-size: 1.05rem;
+            border-radius: 14px;
+        }
+
+        .spec-box {
+            background: var(--card-color);
+            padding: 30px;
+            border-radius: 20px;
+            border-left: 6px solid var(--accent-color);
+            border-top: 1px solid var(--border-color);
+            border-right: 1px solid var(--border-color);
+            border-bottom: 1px solid var(--border-color);
+            box-shadow: var(--shadow-sm);
+            transition: var(--transition);
+        }
+
+        .spec-box:hover {
+            box-shadow: var(--shadow-lg);
+            transform: translateX(5px);
+            border-color: rgba(212, 154, 106, 0.3);
+        }
+
+        .spec-box h4 {
+            color: var(--text-color);
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1.1rem;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .spec-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .spec-item small {
+            color: var(--accent-color);
+            font-weight: 800;
+            text-transform: uppercase;
+            font-size: 0.75rem;
+            letter-spacing: 1px;
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        .spec-item p {
+            margin-bottom: 0;
+            font-size: 0.95rem;
+            color: var(--text-color);
+            font-weight: 600;
+            line-height: 1.4;
+        }
+
+        .app-preview {
+            background: linear-gradient(145deg, var(--card-color), var(--side-color));
+            border-radius: 28px;
+            padding: 18px;
+            position: relative;
+            box-shadow: 0 35px 70px rgba(0, 0, 0, 0.6);
+            border: 1px solid var(--border-color);
+            transition: var(--transition);
+        }
+
+        .app-preview:hover {
+            transform: translateY(-12px) scale(1.02);
+            box-shadow: 0 45px 80px rgba(0, 0, 0, 0.8);
+            border-color: rgba(212, 154, 106, 0.4);
+        }
+
+        .img-dashboard {
+            width: 100%;
+            height: auto;
+            display: block;
+            border-radius: 16px;
+            filter: saturate(1.1) contrast(1.05);
+        }
+
+        .preview-info {
+            position: absolute;
+            bottom: 35px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: rgba(26, 29, 27, 0.8);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            padding: 10px 24px;
+            border-radius: 30px;
+            color: var(--text-color);
+            font-size: 0.85rem;
+            font-weight: 700;
+            letter-spacing: 2px;
+            pointer-events: none;
+            border: 1px solid var(--border-color);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5);
+        }
+
+        .dev-branding-section {
+            margin-top: 100px;
+            background: var(--card-color);
+            padding: 50px;
+            border-radius: 28px;
+            box-shadow: var(--shadow-sm);
+            border: 1px solid var(--border-color);
+            display: flex;
+            align-items: center;
+            gap: 45px;
+            transition: var(--transition);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .dev-branding-section::before {
+            content: '';
+            position: absolute;
+            top: -50px;
+            right: -50px;
+            width: 200px;
+            height: 200px;
+            background: radial-gradient(circle, rgba(212, 154, 106, 0.05) 0%, transparent 70%);
+            border-radius: 50%;
+            pointer-events: none;
+        }
+
+        .dev-branding-section:hover {
+            box-shadow: var(--shadow-lg);
+            border-color: rgba(212, 154, 106, 0.3);
+            transform: translateY(-5px);
+        }
+
+        .dev-avatar {
+            width: 135px;
+            height: 180px;
+            background: linear-gradient(135deg, var(--accent-color), var(--hover-color));
+            border-radius: 20px;
+            box-shadow: 0 15px 30px rgba(212, 154, 106, 0.15);
+            flex-shrink: 0;
+            border: 5px solid var(--side-color);
+            overflow: hidden;
+            position: relative;
+            transition: var(--transition);
+        }
+
+        .dev-avatar img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: top;
+            transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .dev-branding-section:hover .dev-avatar img {
+            transform: scale(1.08);
+        }
+
+        .dev-info h3 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1.8rem;
+            color: var(--text-color);
+            margin-bottom: 8px;
+            font-weight: 800;
+        }
+
+        .dev-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            background: rgba(212, 154, 106, 0.1);
+            color: var(--accent-color);
+            padding: 6px 16px;
+            border-radius: 20px;
+            font-size: 0.75rem;
+            font-weight: 800;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            margin-bottom: 18px;
+            border: 1px solid rgba(212, 154, 106, 0.2);
+        }
+
+        .dev-info p {
+            color: var(--dim-color);
+            font-size: 1.05rem;
+            line-height: 1.8;
+            margin-bottom: 0;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 60px;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .section-title h2 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 2.8rem;
+            color: var(--text-color);
+            margin-bottom: 15px;
+            font-weight: 900;
+        }
+
+        .section-title p {
+            font-size: 1.1rem;
+            color: var(--dim-color);
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 28px;
+        }
+
+        .feature-card {
+            background: var(--card-color);
+            padding: 40px 32px;
+            border-radius: 24px;
+            border: 1px solid var(--border-color);
+            transition: var(--transition);
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .feature-card:hover {
+            transform: translateY(-10px);
+            border-color: rgba(212, 154, 106, 0.3);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .feature-card i {
+            font-size: 2.5rem;
+            color: var(--dim-color);
+            margin-bottom: 25px;
+            transition: var(--transition);
+            display: inline-block;
+        }
+
+        .feature-card:hover i {
+            color: var(--text-color);
+            transform: scale(1.15) rotate(5deg);
+        }
+
+        .feature-card h3 {
+            font-size: 1.3rem;
+            margin-bottom: 12px;
+            color: var(--text-color);
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 800;
+        }
+
+        .feature-card p {
+            font-size: 0.95rem;
+            color: var(--dim-color);
+            flex-grow: 1;
+        }
+
+        .feature-card.premium-exclusive {
+            background: linear-gradient(145deg, var(--card-color) 0%, var(--bg-color) 100%);
+            border: 1px solid rgba(212, 154, 106, 0.4);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5);
+        }
+
+        .feature-card.premium-exclusive h3 {
+            color: var(--accent-color);
+        }
+
+        .feature-card.premium-exclusive i {
+            color: var(--accent-color);
+            text-shadow: 0 0 15px rgba(212, 154, 106, 0.2);
+        }
+
+        .feature-card.premium-exclusive:hover {
+            box-shadow: 0 20px 45px rgba(212, 154, 106, 0.15);
+            transform: translateY(-10px) scale(1.02);
+            border-color: var(--accent-color);
+        }
+
+        .premium-badge-new {
+            background: linear-gradient(90deg, var(--accent-color), var(--hover-color));
+            color: var(--bg-color);
+            padding: 6px 16px;
+            border-radius: 50px;
+            font-size: 0.7rem;
+            font-weight: 900;
+            position: absolute;
+            top: 25px;
+            right: 25px;
+            letter-spacing: 1.5px;
+            box-shadow: 0 5px 15px rgba(212, 154, 106, 0.2);
+            text-transform: uppercase;
+        }
+
+        .guide-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .guide-card {
+            background: var(--card-color);
+            padding: 45px 35px;
+            border-radius: 24px;
+            border: 1px solid var(--border-color);
+            border-top: 8px solid var(--accent-color);
+            box-shadow: var(--shadow-sm);
+            transition: var(--transition);
+        }
+
+        .guide-card:hover {
+            box-shadow: var(--shadow-lg);
+            transform: translateY(-8px);
+            border-color: rgba(212, 154, 106, 0.2);
+        }
+
+        .guide-number {
+            background: rgba(212, 154, 106, 0.1);
+            color: var(--accent-color);
+            width: 60px;
+            height: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.6rem;
+            font-weight: 900;
+            border-radius: 50%;
+            margin-bottom: 25px;
+            font-family: 'Montserrat', sans-serif;
+            border: 2px solid rgba(212, 154, 106, 0.3);
+        }
+
+        .guide-card h3 {
+            font-family: 'Montserrat', sans-serif;
+            color: var(--text-color);
+            margin-bottom: 18px;
+            font-size: 1.35rem;
+            font-weight: 800;
+        }
+
+        .guide-card ul {
+            color: var(--dim-color);
+            padding-left: 20px;
+            line-height: 1.8;
+            font-size: 0.95rem;
+        }
+
+        .guide-card ul li {
+            margin-bottom: 12px;
+        }
+
+        .pricing-container {
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+
+        .table-responsive {
+            width: 100%;
+            overflow-x: auto;
+            border-radius: 20px;
+            box-shadow: var(--shadow-lg);
+            margin-bottom: 70px;
+            background: var(--card-color);
+            border: 1px solid var(--border-color);
+        }
+
+        .comparison-table {
+            width: 100%;
+            border-collapse: collapse;
+            min-width: 650px;
+        }
+
+        .comparison-table th {
+            background: var(--side-color);
+            color: var(--text-color);
+            padding: 24px;
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1.1rem;
+            white-space: nowrap;
+            border-bottom: 2px solid var(--accent-color);
+        }
+
+        .comparison-table td {
+            padding: 20px 24px;
+            border-bottom: 1px solid var(--border-color);
+            text-align: center;
+            font-size: 0.95rem;
+            color: var(--dim-color);
+        }
+
+        .comparison-table tbody tr:last-child td {
+            border-bottom: none;
+        }
+
+        .comparison-table tbody tr:hover {
+            background-color: rgba(255, 255, 255, 0.02);
+        }
+
+        .comparison-table td:first-child {
+            text-align: left;
+            font-weight: 600;
+            color: var(--text-color);
+        }
+
+        .check-yes {
+            color: var(--success);
+            font-size: 1.4rem;
+        }
+
+        .check-no {
+            color: var(--danger);
+            font-size: 1.4rem;
+            opacity: 0.4;
+        }
+
+        .price-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 35px;
+            align-items: center;
+        }
+
+        .price-card {
+            background: var(--card-color);
+            padding: 45px 35px;
+            border-radius: 28px;
+            text-align: center;
+            border: 1px solid var(--border-color);
+            transition: var(--transition);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            height: 100%;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .price-card:hover {
+            box-shadow: var(--shadow-lg);
+            border-color: rgba(212, 154, 106, 0.4);
+            transform: translateY(-8px);
+        }
+
+        .price-card.featured {
+            border: 2px solid var(--accent-color);
+            transform: scale(1.05);
+            background: linear-gradient(to bottom, var(--side-color), var(--card-color));
+            position: relative;
+            box-shadow: 0 25px 50px rgba(0, 0, 0, 0.6);
+            z-index: 1;
+        }
+
+        .price-card.featured:hover {
+            transform: scale(1.07) translateY(-5px);
+            box-shadow: 0 35px 60px rgba(0, 0, 0, 0.8);
+        }
+
+        .price-card.featured::before {
+            content: 'TERPOPULER';
+            position: absolute;
+            top: -16px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: linear-gradient(135deg, var(--accent-color), var(--hover-color));
+            color: var(--bg-color);
+            padding: 8px 24px;
+            border-radius: 30px;
+            font-size: 0.8rem;
+            font-weight: 800;
+            letter-spacing: 2px;
+            box-shadow: 0 6px 15px rgba(212, 154, 106, 0.2);
+        }
+
+        .price-card h4 {
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: var(--accent-color);
+            font-size: 0.9rem;
+            font-weight: 800;
+        }
+
+        .price-card h2 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 3.2rem;
+            margin: 20px 0;
+            color: var(--text-color);
+            font-weight: 900;
+        }
+
+        .price-card p {
+            margin-bottom: 35px;
+            font-size: 0.95rem;
+            color: var(--dim-color);
+            line-height: 1.6;
+            flex-grow: 1;
+        }
+
+        .price-card .download-nav-btn {
+            width: 100%;
+            justify-content: center;
+            padding: 16px;
+            font-size: 1.05rem;
+        }
+
+        .payment-methods-block {
+            margin-top: 70px;
+            text-align: center;
+            background: var(--card-color);
+            padding: 45px 30px;
+            border-radius: 24px;
+            box-shadow: var(--shadow-sm);
+            border: 1px solid var(--border-color);
+        }
+
+        .payment-methods-block h4 {
+            font-family: 'Montserrat', sans-serif;
+            color: var(--text-color);
+            margin-bottom: 30px;
+            font-size: 1.3rem;
+            font-weight: 800;
+        }
+
+        .payment-icons {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            flex-wrap: wrap;
+            align-items: stretch;
+        }
+
+        .pay-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            padding: 20px 30px;
+            border-radius: 16px;
+            background: rgba(255, 255, 255, 0.02);
+            border: 1px solid var(--border-color);
+            transition: var(--transition);
+            text-decoration: none;
+            cursor: pointer;
+            min-width: 140px;
+        }
+
+        .pay-item:hover {
+            border-color: rgba(212, 154, 106, 0.3);
+            transform: translateY(-6px);
+            background: var(--bg-color);
+            box-shadow: 0 12px 25px rgba(0, 0, 0, 0.4);
+        }
+
+        .pay-item i {
+            transition: transform 0.3s ease;
+        }
+
+        .pay-item:hover i {
+            transform: scale(1.15);
+        }
+
+        .pay-item span {
+            font-size: 1.05rem;
+            font-weight: 800;
+            font-family: 'Montserrat', sans-serif;
+            color: var(--text-color);
+        }
+
+        .faq-wrapper {
+            max-width: 850px;
+            margin: 0 auto;
+        }
+
+        .bug-report-banner {
+            background: linear-gradient(135deg, var(--danger), #632a2a);
+            color: var(--text-color);
+            padding: 45px;
+            border-radius: 28px;
+            margin-bottom: 60px;
+            text-align: center;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+            position: relative;
+            overflow: hidden;
+            border: 1px solid rgba(164, 70, 70, 0.3);
+        }
+
+        .bug-report-banner::before {
+            content: '\f188';
+            font-family: "Font Awesome 6 Free";
+            font-weight: 900;
+            position: absolute;
+            font-size: 18rem;
+            opacity: 0.06;
+            right: -20px;
+            bottom: -60px;
+            transform: rotate(-15deg);
+        }
+
+        .bug-report-banner h3 {
+            font-family: 'Montserrat', sans-serif;
+            margin-bottom: 12px;
+            font-size: 1.8rem;
+            font-weight: 800;
+            position: relative;
+            z-index: 1;
+        }
+
+        .bug-report-banner p {
+            margin-bottom: 30px;
+            opacity: 0.95;
+            font-size: 1.1rem;
+            position: relative;
+            z-index: 1;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            color: #ffcccc;
+        }
+
+        .btn-bug {
+            background: var(--text-color);
+            color: var(--danger);
+            padding: 14px 34px;
+            border-radius: 14px;
+            text-decoration: none;
+            font-weight: 800;
+            border: none;
+            cursor: pointer;
+            font-size: 1.05rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            transition: var(--transition);
+            position: relative;
+            z-index: 1;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+        }
+
+        .btn-bug:hover {
+            background: #ffffff;
+            transform: translateY(-4px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.4);
+        }
+
+        .faq-item {
+            background: var(--card-color);
+            margin-bottom: 18px;
+            border-radius: 16px;
+            overflow: hidden;
+            border: 1px solid var(--border-color);
+            transition: var(--transition);
+            box-shadow: var(--shadow-sm);
+        }
+
+        .faq-item:hover {
+            border-color: rgba(212, 154, 106, 0.3);
+            transform: translateX(4px);
+        }
+
+        .faq-btn {
+            width: 100%;
+            padding: 24px 28px;
+            text-align: left;
+            background: none;
+            border: none;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-weight: 700;
+            color: var(--text-color);
+            cursor: pointer;
+            font-family: 'Segoe UI', sans-serif;
+            font-size: 1.05rem;
+        }
+
+        .faq-btn i {
+            color: var(--accent-color);
+            transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            font-size: 1.1rem;
+            background: rgba(212, 154, 106, 0.1);
+            padding: 10px;
+            border-radius: 50%;
+        }
+
+        .faq-content {
+            padding: 0 28px 25px;
+            display: none;
+            color: var(--dim-color);
+            font-size: 0.95rem;
+            line-height: 1.8;
+            border-top: 1px solid var(--border-color);
+            margin-top: 5px;
+            padding-top: 20px;
+            animation: fadeIn 0.4s ease-in-out;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(-8px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        footer {
+            background-color: var(--side-color);
+            color: var(--text-color);
+            padding: 80px 8% 30px;
+            margin-top: 100px;
+            border-top: 1px solid var(--border-color);
+            position: relative;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1.5fr 1fr 1fr 1fr;
+            gap: 50px;
+            margin-bottom: 60px;
+        }
+
+        .footer-col h4 {
+            color: var(--accent-color);
+            margin-bottom: 25px;
+            font-family: 'Montserrat', sans-serif;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            font-size: 1rem;
+            font-weight: 800;
+        }
+
+        .footer-col ul {
+            list-style: none;
+        }
+
+        .footer-col ul li {
+            margin-bottom: 15px;
+        }
+
+        .footer-col a {
+            color: var(--dim-color);
+            text-decoration: none;
+            transition: var(--transition);
+            font-size: 0.95rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .footer-col a:hover {
+            color: var(--text-color);
+            transform: translateX(6px);
+        }
+
+        .footer-col a i {
+            color: var(--accent-color);
+            font-size: 1.1rem;
+        }
+
+        .newsletter-form {
+            display: flex;
+            background: rgba(255, 255, 255, 0.03);
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: inset 0 2px 10px rgba(0, 0, 0, 0.2);
+            border: 1px solid var(--border-color);
+        }
+
+        .newsletter-form input {
+            flex: 1;
+            padding: 15px 20px;
+            border: none;
+            background: transparent;
+            outline: none;
+            font-family: 'Segoe UI', sans-serif;
+            font-size: 0.95rem;
+            color: var(--text-color);
+        }
+
+        .newsletter-form input::placeholder {
+            color: var(--dim-color);
+        }
+
+        .newsletter-form button {
+            background: var(--accent-color);
+            border: none;
+            padding: 0 25px;
+            color: var(--bg-color);
+            cursor: pointer;
+            transition: var(--transition);
+            font-size: 1.1rem;
+        }
+
+        .newsletter-form button:hover {
+            background: var(--hover-color);
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 35px;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+            font-size: 0.9rem;
+            color: var(--dim-color);
+        }
+
+        @media (max-width: 1024px) {
+            .hero-text h1 {
+                font-size: 3.2rem;
+            }
+
+            .price-card.featured {
+                transform: scale(1);
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        @media (max-width: 768px) {
+            nav {
+                height: 75px;
+            }
+
+            .content-container {
+                margin-top: 75px;
+            }
+
+            .hero-section {
+                grid-template-columns: 1fr;
+                text-align: center;
+                gap: 45px;
+            }
+
+            .hero-text h1 {
+                font-size: 2.7rem;
+            }
+
+            .hero-text p {
+                margin-left: auto;
+                margin-right: auto;
+            }
+
+            .hero-buttons {
+                justify-content: center;
+            }
+
+            .spec-box h4 {
+                justify-content: center;
+            }
+
+            .spec-grid {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+
+            .dev-branding-section {
+                flex-direction: column;
+                text-align: center;
+                padding: 40px 25px;
+            }
+
+            .mobile-menu-btn {
+                display: block;
+            }
+
+            .nav-links {
+                position: absolute;
+                top: 75px;
+                left: -100%;
+                width: 100%;
+                height: calc(100vh - 75px);
+                background-color: rgba(18, 20, 19, 0.98);
+                backdrop-filter: blur(15px);
+                -webkit-backdrop-filter: blur(15px);
+                flex-direction: column;
+                align-items: center;
+                padding-top: 40px;
+                transition: 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+                border-top: 1px solid var(--border-color);
+            }
+
+            .nav-links.active {
+                left: 0;
+            }
+
+            .nav-links li {
+                height: auto;
+                width: 100%;
+                margin-bottom: 5px;
+            }
+
+            .tab-btn {
+                width: 100%;
+                justify-content: center;
+                font-size: 1.2rem;
+                padding: 18px 0;
+            }
+
+            .tab-btn::after {
+                display: none;
+            }
+
+            .nav-actions {
+                margin-right: 5px;
+            }
+
+            .nav-actions .download-nav-btn span {
+                display: none;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr;
+                text-align: center;
+                gap: 45px;
+            }
+
+            .footer-col a {
+                justify-content: center;
+            }
+
+            .section-title h2 {
+                font-size: 2.3rem;
+            }
+
+            .tab-content {
+                padding: 60px 6%;
+            }
+
+            .payment-icons {
+                gap: 15px;
+            }
+
+            .pay-item {
+                padding: 15px 20px;
+                min-width: 120px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero-text h1 {
+                font-size: 2.2rem;
+            }
+
+            .hero-buttons .download-nav-btn {
+                width: 100%;
+                justify-content: center;
+            }
+
+            .dev-avatar {
+                width: 110px;
+                height: 146px;
+            }
+
+            .pay-item {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body class="preload">
+
+    <nav>
+        <a href="#" class="logo-area" onclick="showTab('beranda'); return false;"
+            aria-label="Halaman Utama X-Cell Cleaner">
+            <div class="logo-text">XC<span>Cleaner</span></div>
+        </a>
+        <ul class="nav-links" id="navLinks">
+            <li><button class="tab-btn active" onclick="showTab('beranda')">Beranda</button></li>
+            <li><button class="tab-btn" onclick="showTab('fitur')">Fitur Utama</button></li>
+            <li><button class="tab-btn" onclick="showTab('panduan')">Panduan</button></li>
+            <li><button class="tab-btn" onclick="showTab('pembelian')">Lisensi</button></li>
+            <li><button class="tab-btn" onclick="showTab('support')">Bantuan</button></li>
+        </ul>
+        <div class="nav-actions">
+            <button onclick="triggerDownload()" class="download-nav-btn" aria-label="Download Aplikasi">
+                <i class="fas fa-download"></i> <span>Download App</span>
+            </button>
+            <button class="mobile-menu-btn" onclick="toggleMobileMenu()" aria-label="Buka Menu Navigasi">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <div class="content-container">
+
+        <section id="beranda" class="tab-content active">
+            <div class="hero-section">
+                <div class="hero-text">
+                    <h1>Sistem Cerdas Untuk PC Anda yang Lebih Optimal</h1>
+                    <p>X-Cell Cleaner menghadirkan teknologi pembersihan sistem tercanggih dengan estetika tema Dark
+                        Midnight. Sistem akan otomatis memeriksa spesifikasi, RAM, penyimpanan Anda, dan langsung
+                        memberikan saran agar performa PC Anda semakin optimal.</p>
+                    <div class="hero-buttons">
+                        <button onclick="showTab('pembelian')" class="download-nav-btn">
+                            <i class="fas fa-crown"></i> Beli Lisensi Premium
+                        </button>
+                        <button onclick="triggerDownload()" class="download-nav-btn btn-outline">
+                            <i class="fas fa-download"></i> Unduh Gratis
+                        </button>
+                    </div>
+                    <div class="spec-box">
+                        <h4><i class="fas fa-laptop-code"></i> Detail Aplikasi & Spesifikasi</h4>
+                        <div class="spec-grid">
+                            <div class="spec-item">
+                                <small>Versi Saat Ini</small>
+                                <p>v1.2.0 (Build Terbaru)</p>
+                            </div>
+                            <div class="spec-item">
+                                <small>Pengembang</small>
+                                <p>Hadid Excell</p>
+                            </div>
+                            <div class="spec-item">
+                                <small>OS Minimum</small>
+                                <p>Windows 10 / 11 (64-bit)</p>
+                            </div>
+                            <div class="spec-item">
+                                <small>Spesifikasi Minimum</small>
+                                <p>CPU 1.0 GHz, 2 GB RAM, 200 MB Disk</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="app-preview">
+                    <img src="preview.png" alt="Tampilan Dashboard XC-Cleaner" class="img-dashboard" loading="lazy"
+                        onerror="this.src='https://via.placeholder.com/800x500/1E221F/E8E4D9?text=X-Cell+Cleaner+Preview'">
+                    <div class="preview-info">Dark Midnight Dashboard</div>
+                </div>
+            </div>
+
+            <div class="dev-branding-section">
+                <div class="dev-avatar">
+                    <img src="profile.jpg" alt="Foto Developer Hadid Excell" loading="lazy"
+                        onerror="this.src='https://via.placeholder.com/150x200/D49A6A/121413?text=Hadid+Excell'">
+                </div>
+                <div class="dev-info">
+                    <span class="dev-badge"><i class="fas fa-code"></i> Pengembang Independen</span>
+                    <h3>Dirancang oleh Hadid Excell</h3>
+                    <p>"Saya percaya membersihkan sampah di windows itu tidak perlu ribet. Sebagai pengembang mandiri,
+                        saya membangun X-Cell Cleaner karena keresahan pribadi melihat Windows yang makin lama makin
+                        penuh sampah. Software ini saya dedikasikan agar performa sistem Anda bisa segar kembali
+                        dengan beberapa fitur yang di sediakan."</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="fitur" class="tab-content">
+            <div class="section-title">
+                <h2>Fitur Utama & Alat Pembersih</h2>
+                <p>Kumpulan utilitas canggih yang dirancang khusus untuk menstabilkan dan memaksimalkan sistem operasi
+                    Anda.</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <i class="fas fa-magic"></i>
+                    <h3>Pembersihan Cerdas</h3>
+                    <p><strong>Proses sapu jagat sekali klik.</strong> Menjalankan seluruh proses pembersihan dasar
+                        (Sampah Cepat, Log Windows, dan Jejak Internet) secara serentak untuk menghemat waktu.</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-bolt"></i>
+                    <h3>File Sementara</h3>
+                    <p><strong>Pulihkan kapasitas disk dengan aman.</strong> Fitur ini memotong cache permukaan, 
+                        file temporary, dan Recycle Bin tanpa merusak inti sistem.</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-file-alt"></i>
+                    <h3>Log & Cache Sistem</h3>
+                    <p><strong>Hapus jejak error dan file dump OS.</strong> Setiap ada crash di sistem akan dicatat
+                        menjadi file dump. Sistem akan melacak dan menghapus file ini yang sering memakan ruang.</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-globe"></i>
+                    <h3>Riwayat Browser</h3>
+                    <p><strong>Hapus file sisa peramban web.</strong> Sistem akan menganalisis profil browser Anda
+                        (Chrome, Edge, dll) untuk menghapus cache GPU dan media yang memberatkan saat browsing.</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-memory"></i>
+                    <h3>Optimasi RAM</h3>
+                    <p><strong>Maksimalkan Kapasitas RAM Anda.</strong> Sistem akan memerintahkan OS untuk menutup
+                        proses idle yang tidak merespon di latar belakang, membuat RAM lebih lega.</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-trash-can"></i>
+                    <h3>Aplikasi & Fitur</h3>
+                    <p><strong>Audit Aplikasi yang Terinstall.</strong> Membaca database murni Windows untuk mendata
+                        aplikasi Anda. (Memandu Anda ke jalur pencabutan resmi Windows agar bersih tuntas).</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-copy"></i>
+                    <h3>File Duplikat</h3>
+                    <p><strong>Cari File Ganda yang Mengisi Ruang.</strong> Tingkat akurasi 100% menggunakan checksum
+                        MD5. Apabila ada file yang isinya sama persis, sistem akan menemukannya agar dapat Anda hapus.
+                    </p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-folder-open"></i>
+                    <h3>Folder Kosong</h3>
+                    <p><strong>Percepat Indexing Sistem Operasi.</strong> Folder kosong tidak memakan memori, namun
+                        memperlambat pencarian indeks pada Windows. Aplikasi akan menghapus folder ini secara otomatis
+                        dan aman.</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-hard-drive"></i>
+                    <h3>Defrag Drive</h3>
+                    <p><strong>Rapikan Susunan Drive Penyimpanan.</strong> Sistem akan mendeteksi tipe disk (HDD/SSD) dan membuka fitur bawaan untuk merapikan tata letak data agar kecepatan baca tulis perangkat semakin baik.</p>
+                </div>
+
+                <div class="feature-card premium-exclusive">
+                    <span class="premium-badge-new">Premium</span>
+                    <i class="fas fa-search-plus"></i>
+                    <h3>Pindai Mendalam</h3>
+                    <p><strong>Pembersihan PC paling maksimal.</strong> Sistem akan memindai folder tersembunyi seperti
+                        sisa update Windows atau aplikasi lama yang tidak terhapus sempurna.</p>
+                </div>
+                <div class="feature-card premium-exclusive">
+                    <span class="premium-badge-new">Premium</span>
+                    <i class="fas fa-user-secret"></i>
+                    <h3>Perlindungan Privasi</h3>
+                    <p><strong>Amankan identitas digital Anda.</strong> Sistem akan memblokir pelacak (tracker),
+                        menghapus cookies, dan membersihkan riwayat pencarian perangkat untuk menjaga privasi Anda.</p>
+                </div>
+                <div class="feature-card premium-exclusive">
+                    <span class="premium-badge-new">Premium</span>
+                    <i class="fas fa-cogs"></i>
+                    <h3>Optimasi Registry</h3>
+                    <p><strong>Koreksi file database rahasia Windows.</strong> Registry adalah inti OS Windows. Fitur
+                        ini akan menghapus anomali dan path mati lengkap dengan pencadangan (Backup) otomatis agar aman.
+                    </p>
+                </div>
+                <div class="feature-card premium-exclusive">
+                    <span class="premium-badge-new">Premium</span>
+                    <i class="fas fa-network-wired"></i>
+                    <h3>Konfigurasi DNS</h3>
+                    <p><strong>Perlancar Ping Game dan Web Browsing.</strong> Aplikasi akan membuang (flush) DNS,
+                        memperbarui IP Anda, serta mereset koneksi jaringan agar lebih lancar tanpa lag.</p>
+                </div>
+                <div class="feature-card premium-exclusive">
+                    <span class="premium-badge-new">Premium</span>
+                    <i class="fas fa-gamepad"></i>
+                    <h3>Mode Game</h3>
+                    <p><strong>Minimalkan Aplikasi Latar.</strong> Sistem secara otomatis memaksa Windows untuk menurunkan prioritas aplikasi
+                        lain agar CPU dan RAM terfokus penuh untuk bermain Game.</p>
+                </div>
+                <div class="feature-card premium-exclusive">
+                    <span class="premium-badge-new">Premium</span>
+                    <i class="fas fa-rocket"></i>
+                    <h3>Aplikasi Startup</h3>
+                    <p><strong>Percepat Waktu Booting PC Anda.</strong> Melihat daftar aplikasi yang membebani kinerja
+                        saat PC baru dihidupkan. Anda dapat mematikannya sekaligus untuk mempercepat booting ke desktop.</p>
+                </div>
+                <div class="feature-card premium-exclusive">
+                    <span class="premium-badge-new">Premium</span>
+                    <i class="fas fa-weight-hanging"></i>
+                    <h3>File Besar</h3>
+                    <p><strong>Isolasi data berukuran jumbo (>100MB).</strong> Aplikasi akan memindai ruang penyimpanan
+                        untuk mencari file besar yang mungkin tidak lagi diperlukan (seperti film lama atau sisa
+                        installer).</p>
+                </div>
+                <div class="feature-card premium-exclusive">
+                    <span class="premium-badge-new">Premium</span>
+                    <i class="fas fa-skull-crossbones"></i>
+                    <h3>Hapus Permanen</h3>
+                    <p><strong>Buat File Hilang Tanpa Jejak.</strong> Aplikasi bekerja layaknya mesin penghancur kertas, akan menimpa file Anda berkali-kali. Sangat berguna agar file rahasia mustahil dikembalikan lagi.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="panduan" class="tab-content">
+            <div class="section-title">
+                <h2>Panduan Instalasi & Pemakaian</h2>
+                <p>Langkah mudah untuk mulai mengoptimalkan performa perangkat komputer dan laptop Anda.</p>
+            </div>
+            <div class="guide-grid">
+                <div class="guide-card">
+                    <div class="guide-number">1</div>
+                    <h3>Unduh & Instalasi</h3>
+                    <ul>
+                        <li>Pastikan Anda telah mengunduh installer resmi melalui tombol <strong>Download App</strong>.
+                        </li>
+                        <li>Cari file <code>XCell-Cleaner-Installer.exe</code> di folder Downloads Anda, lalu klik dua
+                            kali.</li>
+                        <li>Ikuti jendela panduan instalasi hingga selesai.</li>
+                        <li>Berikan konfirmasi <strong>"Yes"</strong> pada jendela UAC Administrator saat diminta, agar
+                            aplikasi mendapat izin penuh.</li>
+                    </ul>
+                </div>
+                <div class="guide-card">
+                    <div class="guide-number">2</div>
+                    <h3>Aktivasi Premium</h3>
+                    <ul>
+                        <li>Buka aplikasi X-Cell Cleaner dan catat <strong>ID Perangkat (HWID)</strong> Anda di menu
+                            Aktivasi Premium.</li>
+                        <li>Beli lisensi melalui halaman website ini.</li>
+                        <li>Masukkan Kode Aktivasi (License Key) yang kami berikan ke dalam menu <strong>Aktivasi
+                                Premium</strong> di aplikasi.</li>
+                        <li>Klik Verifikasi, dan fitur Premium terbuka permanen.</li>
+                    </ul>
+                </div>
+                <div class="guide-card">
+                    <div class="guide-number">3</div>
+                    <h3>Pemakaian Dasar</h3>
+                    <ul>
+                        <li>Buka menu <strong>Pembersihan Dasar</strong> untuk melakukan sapuan dasar yang sangat aman.
+                        </li>
+                        <li>Gunakan menu <strong>Pembersihan Cerdas</strong> untuk proses sapu jagat sekali klik.</li>
+                        <li>Bagi pengguna Premium, navigasi ke <strong>Pembersihan Lanjutan</strong> untuk menjangkau hingga
+                            ke akar OS dan Registry.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="pembelian" class="tab-content">
+            <div class="section-title">
+                <h2>Lisensi & Pembelian</h2>
+                <p>Lisensi dikunci menggunakan enkripsi HMAC-SHA256 khusus untuk ID Perangkat keras Anda (HWID Binding).</p>
+            </div>
+            <div class="pricing-container">
+                <div class="table-responsive">
+                    <table class="comparison-table">
+                        <thead>
+                            <tr>
+                                <th>Fitur & Kemampuan Sistem</th>
+                                <th>Versi Gratis</th>
+                                <th>Premium (Full Version)</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Pembersihan Cerdas</td>
+                                <td><i class="fas fa-check-circle check-yes"></i></td>
+                                <td><i class="fas fa-check-circle check-yes"></i></td>
+                            </tr>
+                            <tr>
+                                <td>File Sementara</td>
+                                <td><i class="fas fa-check-circle check-yes"></i></td>
+                                <td><i class="fas fa-check-circle check-yes"></i></td>
+                            </tr>
+                            <tr>
+                                <td>Log & Cache Sistem</td>
+                                <td><i class="fas fa-check-circle check-yes"></i></td>
+                                <td><i class="fas fa-check-circle check-yes"></i></td>
+                            </tr>
+                            <tr>
+                                <td>Riwayat Browser</td>
+                                <td><i class="fas fa-check-circle check-yes"></i></td>
+                                <td><i class="fas fa-check-circle check-yes"></i></td>
+                            </tr>
+                            <tr>
+                                <td>Optimasi RAM</td>
+                                <td><i class="fas fa-check-circle check-yes"></i></td>
+                                <td><i class="fas fa-check-circle check-yes"></i></td>
+                            </tr>
+                            <tr>
+                                <td>Aplikasi & Fitur</td>
+                                <td><i class="fas fa-check-circle check-yes"></i></td>
+                                <td><i class="fas fa-check-circle check-yes"></i></td>
+                            </tr>
+                            <tr>
+                                <td>File Duplikat</td>
+                                <td><i class="fas fa-check-circle check-yes"></i></td>
+                                <td><i class="fas fa-check-circle check-yes"></i></td>
+                            </tr>
+                            <tr>
+                                <td>Folder Kosong</td>
+                                <td><i class="fas fa-check-circle check-yes"></i></td>
+                                <td><i class="fas fa-check-circle check-yes"></i></td>
+                            </tr>
+                            <tr>
+                                <td>Defrag Drive</td>
+                                <td><i class="fas fa-check-circle check-yes"></i></td>
+                                <td><i class="fas fa-check-circle check-yes"></i></td>
+                            </tr>
+                            <tr>
+                                <td>Pindai Mendalam</td>
+                                <td><i class="fas fa-times-circle check-no"></i></td>
+                                <td><i class="fas fa-check-circle check-yes"></i></td>
+                            </tr>
+                            <tr>
+                                <td>Perlindungan Privasi</td>
+                                <td><i class="fas fa-times-circle check-no"></i></td>
+                                <td><i class="fas fa-check-circle check-yes"></i></td>
+                            </tr>
+                            <tr>
+                                <td>Optimasi Registry</td>
+                                <td><i class="fas fa-times-circle check-no"></i></td>
+                                <td><i class="fas fa-check-circle check-yes"></i></td>
+                            </tr>
+                            <tr>
+                                <td>Konfigurasi DNS</td>
+                                <td><i class="fas fa-times-circle check-no"></i></td>
+                                <td><i class="fas fa-check-circle check-yes"></i></td>
+                            </tr>
+                            <tr>
+                                <td>Mode Game</td>
+                                <td><i class="fas fa-times-circle check-no"></i></td>
+                                <td><i class="fas fa-check-circle check-yes"></i></td>
+                            </tr>
+                            <tr>
+                                <td>Aplikasi Startup</td>
+                                <td><i class="fas fa-times-circle check-no"></i></td>
+                                <td><i class="fas fa-check-circle check-yes"></i></td>
+                            </tr>
+                            <tr>
+                                <td>File Besar</td>
+                                <td><i class="fas fa-times-circle check-no"></i></td>
+                                <td><i class="fas fa-check-circle check-yes"></i></td>
+                            </tr>
+                            <tr>
+                                <td>Hapus Permanen</td>
+                                <td><i class="fas fa-times-circle check-no"></i></td>
+                                <td><i class="fas fa-check-circle check-yes"></i></td>
+                            </tr>
+                            <tr>
+                                <td>Ganti Tema Tampilan Eksklusif</td>
+                                <td><i class="fas fa-times-circle check-no"></i></td>
+                                <td><i class="fas fa-check-circle check-yes"></i></td>
+                            </tr>
+                            <tr>
+                                <td>Dukungan Langsung Developer</td>
+                                <td><i class="fas fa-times-circle check-no"></i></td>
+                                <td><i class="fas fa-check-circle check-yes"></i></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="price-grid">
+                    <div class="price-card">
+                        <div>
+                            <h4>Paket Harian</h4>
+                            <h2>Rp 5.000</h2>
+                            <p>Akses 24 Jam Fitur Premium penuh. Cocok untuk optimasi mendadak dan darurat pada PC Anda.
+                            </p>
+                        </div>
+                        <button onclick="triggerPurchase('Harian')" class="download-nav-btn btn-outline">Beli
+                            Sekarang</button>
+                    </div>
+                    <div class="price-card featured">
+                        <div>
+                            <h4>Paket Bulanan</h4>
+                            <h2>Rp 45.000</h2>
+                            <p>Proteksi rutin setiap bulan. Fitur paling populer dan direkomendasikan oleh pelanggan
+                                setia.</p>
+                        </div>
+                        <button onclick="triggerPurchase('Bulanan')" class="download-nav-btn"><i
+                                class="fas fa-crown"></i> Pilih Paket</button>
+                    </div>
+                    <div class="price-card">
+                        <div>
+                            <h4>Paket Tahunan</h4>
+                            <h2>Rp 350.000</h2>
+                            <p>Hemat lebih dari 35%. Investasi jangka panjang terbaik untuk menjaga kesehatan jangka
+                                panjang perangkat.</p>
+                        </div>
+                        <button onclick="triggerPurchase('Tahunan')" class="download-nav-btn btn-outline">Beli
+                            Sekarang</button>
+                    </div>
+                </div>
+
+                <div class="payment-methods-block">
+                    <h4>Metode Pembayaran Tersedia</h4>
+                    <div class="payment-icons">
+                        <a href="gojek://gopay" target="_blank" rel="noopener noreferrer" class="pay-item"
+                            aria-label="Bayar dengan GoPay">
+                            <i class="fas fa-wallet" style="color: #00AEDB; font-size: 2.5rem;"></i>
+                            <span style="color: #00AEDB;">GoPay</span>
+                        </a>
+                        <a href="https://link.dana.id/" target="_blank" rel="noopener noreferrer" class="pay-item"
+                            aria-label="Bayar dengan DANA">
+                            <i class="fas fa-wallet" style="color: #118EEA; font-size: 2.5rem;"></i>
+                            <span style="color: #118EEA;">DANA</span>
+                        </a>
+                        <a href="ovo://" target="_blank" rel="noopener noreferrer" class="pay-item"
+                            aria-label="Bayar dengan OVO">
+                            <i class="fas fa-wallet" style="color: #4C2A86; font-size: 2.5rem;"></i>
+                            <span style="color: #4C2A86;">OVO</span>
+                        </a>
+                        <a href="javascript:void(0)" onclick="triggerPurchase('via Scan QRIS')" class="pay-item"
+                            aria-label="Bayar dengan QRIS">
+                            <i class="fas fa-qrcode" style="color: #E62129; font-size: 2.5rem;"></i>
+                            <span style="color: #E62129;">QRIS</span>
+                        </a>
+                    </div>
+                    <p style="margin-top: 25px; font-size: 0.95rem; color: var(--dim-color);">Klik tombol di atas untuk
+                        instruksi pembayaran manual via WhatsApp Developer.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="support" class="tab-content">
+            <div class="section-title">
+                <h2>Bantuan Pemula & FAQ</h2>
+                <p>Jawaban atas keluhan dan pertanyaan yang paling sering ditanyakan.</p>
+            </div>
+            <div class="faq-wrapper">
+                <div class="bug-report-banner">
+                    <i class="fas fa-bug" style="font-size: 2.8rem; margin-bottom: 20px; display: block;"></i>
+                    <h3>Punya Masukan atau Menemukan Bug?</h3>
+                    <p>Laporan langsung Anda sangat berharga untuk pengembangan X-Cell Cleaner selanjutnya. Sistem akan
+                        mengarahkan pesan Anda langsung ke Developer.</p>
+                    <button onclick="reportBug()" class="btn-bug">
+                        <i class="fas fa-paper-plane"></i> Lapor via WhatsApp
+                    </button>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-btn">Apakah aplikasi ini akan menghapus foto atau data2 saya? <i
+                            class="fas fa-plus"></i></button>
+                    <div class="faq-content">Sama sekali tidak. Aplikasi ini hanya bekerja di folder khusus tempat
+                        perangkat menyimpan sampah sistem seperti Cache dan folder Temporary. File pribadi Anda di
+                        folder Documents, Downloads, atau Pictures tidak akan disentuh.</div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-btn">Kenapa ada tombol atau menu yang tidak bisa dibuka? <i
+                            class="fas fa-plus"></i></button>
+                    <div class="faq-content">Ini berarti akses Premium Anda terkunci. Fitur tersebut eksklusif hanya
+                        untuk pengguna Premium (Full Version). Anda memerlukan lisensi aktivasi agar bisa
+                        menggunakannya.</div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-btn">Apa bedanya Pembersihan Cerdas dan Pindai Mendalam? <i
+                            class="fas fa-plus"></i></button>
+                    <div class="faq-content">Pembersihan Cerdas hanya menghapus sampah harian yang ringan dengan cepat tanpa merusak inti sistem. Sedangkan Pindai Mendalam membongkar tumpukan sampah raksasa hingga ke akar sistem, seperti membuang file sisa Update Windows yang sudah usang.</div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-btn">Apakah modifikasi Optimasi Registry aman untuk dilakukan? <i
+                            class="fas fa-plus"></i></button>
+                    <div class="faq-content">Sangat aman. Sistem otomatis membuat file Backup sebelum melakukan
+                        modifikasi apapun pada Registry Windows Anda. Jika terjadi masalah, Anda bisa menggunakan pengaturan bawaan (Restore Point) untuk mengembalikannya.</div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-btn">Apakah aplikasi ini butuh akses internet untuk bekerja? <i
+                            class="fas fa-plus"></i></button>
+                    <div class="faq-content">Tidak. X-Cell Cleaner bekerja secara offline di perangkat Anda sendiri.
+                        Kecuali untuk pengecekan jam aktivasi lisensi (NTP Time) untuk mencegah peretasan tanggal. Kami tidak memanen data, privasi Anda 100% terjaga.</div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-btn">Kenapa aplikasi meminta izin Administrator saat dibuka? <i
+                            class="fas fa-plus"></i></button>
+                    <div class="faq-content">Aplikasi membutuhkan izin 'Run as Administrator' agar mendapat izin penuh
+                        untuk memodifikasi Registry Anda dan menjangkau folder sistem Windows terdalam (seperti System32
+                        dan folder instalasi) yang dikunci oleh OS.</div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-btn">Apa itu Hardware ID atau HWID yang ada di menu Lisensi? <i
+                            class="fas fa-plus"></i></button>
+                    <div class="faq-content">HWID adalah kode unik (terenkripsi SHA3 256-bit) yang menjadi identitas
+                        perangkat keras Anda (kombinasi Prosesor, Registry, dan OS). Kode ini digunakan untuk mengunci
+                        lisensi menggunakan HMAC agar tidak disalahgunakan atau dicuri oleh orang lain.</div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-btn">Kenapa antivirus mendeteksi aplikasi ini sebagai ancaman? <i
+                            class="fas fa-plus"></i></button>
+                    <div class="faq-content">Ini sering terjadi (False Positive) pada aplikasi pembersih karena aplikasi
+                        ini memodifikasi Registry Windows, mendeteksi anti-debug, dan menghapus file dari sistem inti. Kami
+                        menjamin aplikasi ini sepenuhnya aman.</div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-btn">Gimana kalau saya ingin memindahkan lisensi ke perangkat baru? <i
+                            class="fas fa-plus"></i></button>
+                    <div class="faq-content">Karena lisensi terkunci pada identitas PC lama (HWID), Anda perlu
+                        menghubungi layanan bantuan Developer kami via WhatsApp untuk melakukan reset lisensi manual.
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-btn">Apa fungsi dari fitur Optimasi RAM? <i
+                            class="fas fa-plus"></i></button>
+                    <div class="faq-content">Fitur ini menggunakan WinAPI untuk meminta OS melepaskan beban memori
+                        (*EmptyWorkingSet*) yang tidak terpakai secara paksa dari proses aplikasi di latar belakang. Ini
+                        akan memberikan ruang lebih lega bagi PC Anda sesaat sebelum menjalankan game atau aplikasi berat.</div>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-col">
+                <div class="logo-text" style="margin-bottom: 20px;">X-Cell<span>Cleaner</span></div>
+                <p style="color: var(--dim-color); font-size: 0.95rem; line-height: 1.8;">Pembersih sistem tercanggih
+                    dengan estetika Dark Midnight. Dirancang untuk mengembalikan performa PC Windows Anda layaknya
+                    perangkat baru.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Sosial Media</h4>
+                <ul>
+                    <li><a href="https://www.instagram.com/hadidnugraha28/" target="_blank" aria-label="Instagram"><i
+                                class="fab fa-instagram"></i> Instagram</a></li>
+                    <li><a href="https://www.facebook.com/hadid.nugraha.9?locale=id_ID" target="_blank"
+                            aria-label="Facebook"><i class="fab fa-facebook"></i> Facebook</a></li>
+                    <li><a href="https://tiktok.com/" target="_blank" aria-label="TikTok"><i class="fab fa-tiktok"></i>
+                            TikTok</a></li>
+                    <li><a href="https://wa.me/6285718023296" target="_blank" aria-label="WhatsApp"><i
+                                class="fab fa-whatsapp"></i> WhatsApp</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Legal & Info</h4>
+                <ul>
+                    <li><a href="terms-of-service.txt" download="Terms_of_Service_XCell.txt"><i
+                                class="fas fa-file-contract"></i> Terms of Service</a></li>
+                    <li><a href="privacy-policy.txt" download="Privacy_Policy_XCell.txt"><i
+                                class="fas fa-user-shield"></i> Privacy Policy</a></li>
+                    <li><a href="cookies-policy.txt" download="Cookies_Policy_XCell.txt"><i
+                                class="fas fa-cookie-bite"></i> Cookies Policy</a></li>
+                    <li><a href="mailto:hadidnugraha28@gmail.com"><i class="fas fa-envelope"></i> Email Developer</a>
+                    </li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Newsletter</h4>
+                <p style="font-size: 0.9rem; color: var(--dim-color); margin-bottom: 15px;">Dapatkan info diskon dan
+                    update rilis selanjutnya.</p>
+                <form class="newsletter-form" id="newsletterForm">
+                    <input type="email" placeholder="Alamat Email..." required aria-label="Alamat Email">
+                    <button type="submit" aria-label="Berlangganan"><i class="fas fa-paper-plane"></i></button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>X-Cell Cleaner © 2026. Dikembangkan secara mandiri oleh <strong>Hadid Excell</strong>. Seluruh Hak Cipta
+                Dilindungi Undang-Undang.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Logika Mobile Menu
+        const mobileBtn = document.querySelector('.mobile-menu-btn');
+        const navLinks = document.getElementById('navLinks');
+        const icon = mobileBtn.querySelector('i');
+
+        function toggleMobileMenu() {
+            const isActive = navLinks.classList.toggle('active');
+            icon.className = isActive ? 'fas fa-times' : 'fas fa-bars';
+        }
+
+        // Logika Tab System
+        function showTab(tabId) {
+            const contents = document.querySelectorAll('.tab-content');
+            contents.forEach(content => {
+                content.classList.remove('active');
+                // Mereset animasi dengan cara yang bersih
+                content.style.animation = 'none';
+                content.offsetHeight; // trigger reflow
+                content.style.animation = null;
+            });
+
+            const buttons = document.querySelectorAll('.tab-btn');
+            buttons.forEach(btn => btn.classList.remove('active'));
+
+            const targetTab = document.getElementById(tabId);
+            if (targetTab) targetTab.classList.add('active');
+
+            buttons.forEach(btn => {
+                if (btn.getAttribute('onclick').includes(tabId)) {
+                    btn.classList.add('active');
+                }
+            });
+
+            if (navLinks.classList.contains('active')) {
+                toggleMobileMenu();
+            }
+
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        // Action Functions
+        function triggerDownload() {
+            window.location.href = "https://drive.google.com/file/d/16ddNsCTEwphh-H-wktt1o9TZ2GbQkb7I/view?usp=sharing";
+        }
+
+        function triggerPurchase(paket) {
+            const pesan = `Halo Developer X-Cell Cleaner,%0A%0ASaya tertarik untuk membeli Paket Premium *${paket}*.%0AMohon panduan untuk melanjutkan proses pembayaran dan aktivasi HWID saya.%0A%0ATerima kasih.`;
+            window.open(`https://wa.me/6285718023296?text=${pesan}`, '_blank');
+        }
+
+        function reportBug() {
+            const pesanBug = `Halo Hadid Excell,%0A%0ASaya menemukan kendala/bug pada X-Cell Cleaner.%0A%0A*Deskripsi Masalah:*%0A...%0A%0A*Kapan ini terjadi?*%0A...`;
+            window.open(`https://wa.me/6285718023296?text=${pesanBug}`, '_blank');
+        }
+
+        // Logika FAQ Accordion
+        document.querySelectorAll('.faq-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                const content = btn.nextElementSibling;
+                const activeIcon = btn.querySelector('i');
+                const allContents = document.querySelectorAll('.faq-content');
+                const allIcons = document.querySelectorAll('.faq-btn i');
+
+                allContents.forEach(c => {
+                    if (c !== content) c.style.display = "none";
+                });
+
+                allIcons.forEach(i => {
+                    if (i !== activeIcon) {
+                        i.classList.replace('fa-minus', 'fa-plus');
+                        i.style.transform = "rotate(0deg)";
+                        i.style.background = "rgba(212, 154, 106, 0.1)";
+                        i.style.color = "var(--accent-color)";
+                    }
+                });
+
+                if (content.style.display === "block") {
+                    content.style.display = "none";
+                    activeIcon.classList.replace('fa-minus', 'fa-plus');
+                    activeIcon.style.transform = "rotate(0deg)";
+                    activeIcon.style.background = "rgba(212, 154, 106, 0.1)";
+                    activeIcon.style.color = "var(--accent-color)";
+                } else {
+                    content.style.display = "block";
+                    activeIcon.classList.replace('fa-plus', 'fa-minus');
+                    activeIcon.style.transform = "rotate(180deg)";
+                    activeIcon.style.background = "var(--accent-color)";
+                    activeIcon.style.color = "var(--bg-color)";
+                }
+            });
+        });
+
+        // Event Listener untuk Form Newsletter (Clean Code)
+        document.getElementById('newsletterForm').addEventListener('submit', function (event) {
+            event.preventDefault();
+            alert('Email berhasil terdaftar di database kami.');
+            this.reset();
+        });
+
+        // Menghapus Class Preload
+        window.addEventListener('load', function () {
+            setTimeout(() => {
+                document.body.classList.remove('preload');
+            }, 100);
+        });
+    </script>
+</body>
+
+</html>

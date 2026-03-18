@@ -1,0 +1,19 @@
+PRIVACY POLICY (KEBIJAKAN PRIVASI)
+Aplikasi: X-Cell Cleaner v1.2.0
+Pengembang: Hadid Excell
+
+Privasi Anda adalah prioritas utama kami. Kami membangun X-Cell Cleaner dengan prinsip transparansi dan keamanan data pengguna.
+
+1. APLIKASI BERJALAN SECARA OFFLINE
+X-Cell Cleaner dirancang untuk bekerja secara mandiri (Offline) di perangkat PC/Laptop Anda tanpa membutuhkan koneksi internet aktif untuk memindai atau membersihkan file. Koneksi internet hanya digunakan sesekali untuk sinkronisasi waktu (NTP Server Time) guna memvalidasi masa berlaku lisensi. Kami TIDAK memanen, mengunggah, atau menyimpan file pribadi (dokumen, foto, video) Anda ke server eksternal mana pun.
+
+2. PENGUMPULAN HARDWARE ID (HWID)
+Satu-satunya data identifikasi yang diproses oleh aplikasi adalah Hardware ID (HWID) perangkat Anda. HWID ini dienkripsi secara aman menggunakan standar SHA-256 dan di-hash (HMAC) murni secara lokal. Data ini hanya digunakan untuk mengunci dan memvalidasi Lisensi Premium di perangkat Anda.
+
+3. MODUL PERLINDUNGAN PRIVASI
+Fitur "Perlindungan Privasi" dan "Riwayat Browser" berfungsi untuk melindungi Anda dengan menghapus riwayat selancar web (Cookies, History), data cache peramban, dan jejak pelacak (Tracker) langsung dari direktori lokal Windows Anda. Data ini dihancurkan secara permanen di perangkat Anda dan tidak dikirimkan kepada kami.
+
+4. KEAMANAN PENYIMPANAN PENGATURAN
+Seluruh preferensi pengaturan aplikasi Anda (Tema, Auto-Startup, dll) disimpan dalam file konfigurasi lokal yang dienkripsi menggunakan standar militer AES-GCM (dengan base64 fallback) untuk mencegah manipulasi, peretasan lisensi, atau campur tangan pihak ketiga.
+
+Jika Anda memiliki kekhawatiran terkait privasi, silakan hubungi Pengembang melalui WhatsApp atau Email resmi yang tertera di website.

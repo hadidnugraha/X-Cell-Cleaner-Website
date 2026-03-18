@@ -1,0 +1,23 @@
+END-USER LICENSE AGREEMENT (EULA)
+Perangkat Lunak: X-Cell Cleaner v1.2.0
+Pemegang Hak Cipta: Hadid Excell (2026)
+
+PENTING: BACALAH PERJANJIAN INI DENGAN SAKSAMA SEBELUM MENGGUNAKAN PERANGKAT LUNAK INI.
+
+Dengan menginstal, menyalin, atau menggunakan X-Cell Cleaner ("Perangkat Lunak"), Anda secara hukum mengikatkan diri dengan ketentuan EULA ini.
+
+1. PEMBERIAN LISENSI
+Pengembang memberikan Anda hak terbatas, non-eksklusif, dan tidak dapat dipindahtangankan untuk menginstal dan menggunakan Perangkat Lunak ini secara pribadi pada perangkat Windows yang Anda miliki sesuai dengan jenis versi yang digunakan (Mode Standar Gratis atau Edisi Premium).
+
+2. HAK CIPTA DAN KEPEMILIKAN
+Seluruh hak cipta, desain antarmuka (WinUI 3 / CustomTkinter), algoritma pembersihan (seperti Pembersihan Cerdas dan Pindai Mendalam), dan kode sumber dari X-Cell Cleaner sepenuhnya dimiliki oleh Hadid Excell. Perangkat Lunak ini dilindungi oleh undang-undang kekayaan intelektual.
+
+3. LARANGAN PENGGUNAAN
+Anda TIDAK diizinkan untuk:
+a. Membongkar, mendekompilasi (reverse engineering), atau mencoba menemukan kode sumber asli dari Perangkat Lunak.
+b. Memodifikasi file inti, memanipulasi memori waktu, atau mencoba melakukan bypass pada sistem enkripsi HMAC-SHA256 yang tertanam dalam sistem keamanan untuk membajak lisensi Premium.
+c. Mendistribusikan ulang, menjual, membuat alat keygen ilegal, atau menyewakan Perangkat Lunak ini tanpa izin tertulis dari Pengembang.
+d. Menggunakan Perangkat Lunak untuk tujuan merusak komponen sistem Windows orang lain.
+
+4. PENGHENTIAN
+EULA ini berlaku efektif hingga dihentikan. Hak lisensi Anda akan otomatis hangus dan dibatalkan tanpa pemberitahuan jika Anda gagal mematuhi salah satu ketentuan dalam perjanjian ini. Saat penghentian, Anda harus menghapus seluruh salinan Perangkat Lunak beserta file konfigurasinya dari perangkat Anda.

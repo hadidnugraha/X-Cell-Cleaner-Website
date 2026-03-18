@@ -1,0 +1,24 @@
+TERMS OF SERVICE (SYARAT DAN KETENTUAN)
+Aplikasi: X-Cell Cleaner
+Versi: v1.2.0
+Pengembang: Hadid Excell
+Pembaruan Terakhir: Maret 2026
+
+Dengan mengunduh, menginstal, dan menggunakan X-Cell Cleaner, Anda menyetujui syarat dan ketentuan berikut:
+
+1. KETENTUAN PENGGUNAAN LISENSI
+- Versi Gratis (Standar) dapat digunakan tanpa batas waktu dengan akses ke modul dasar.
+- Versi Premium (Pro Version) memerlukan pembelian lisensi yang dikunci secara spesifik pada perangkat keras Anda (Hardware ID / HWID Binding) menggunakan enkripsi HMAC-SHA256.
+- Lisensi Premium hanya berlaku untuk 1 (satu) perangkat. Pemindahan lisensi ke PC baru memerlukan persetujuan dan verifikasi manual dari pihak Pengembang untuk melakukan reset HWID.
+
+2. FITUR LANJUTAN & RISIKO PENGGUNAAN
+Beberapa fitur lanjutan berinteraksi langsung dengan inti OS Windows Anda. Dengan menggunakan aplikasi ini, Anda memahami dan menyetujui bahwa:
+- OPTIMASI REGISTRY: Memodifikasi Registry berisiko menyebabkan instabilitas OS Windows. Meskipun aplikasi membuat cadangan (Reg Backup) otomatis dan mendukung System Restore Point, Pengembang tidak bertanggung jawab atas kerusakan sistem yang terjadi akibat kelalaian pengguna.
+- HAPUS PERMANEN & DEFRAG DRIVE: Penggunaan fitur ini pada drive bertipe Solid State Drive (SSD / NVMe) yang dilakukan secara terus-menerus dapat mengurangi umur (TBW) SSD Anda akibat intervensi pada algoritma 'Wear-Leveling'.
+- OPTIMASI RAM & MODE GAME: Aplikasi akan memaksa OS untuk menurunkan prioritas memori dan mematikan proses latar belakang tertentu secara paksa. Harap simpan pekerjaan atau dokumen Anda sebelum menjalankan fitur ini.
+
+3. BATASAN TANGGUNG JAWAB (DISCLAIMER)
+Aplikasi X-Cell Cleaner disediakan secara "AS IS" (sebagaimana adanya). Pengembang (Hadid Excell) tidak bertanggung jawab atas hilangnya data pribadi, kerusakan perangkat keras, atau kerugian finansial yang diakibatkan oleh penggunaan perangkat lunak ini.
+
+4. KEBIJAKAN PENGEMBALIAN DANA (REFUND)
+Karena sistem lisensi langsung terikat dengan HWID perangkat Anda seketika setelah diaktifkan dan tervalidasi oleh sistem, seluruh pembelian lisensi bersifat final dan tidak dapat dikembalikan (Non-refundable).
